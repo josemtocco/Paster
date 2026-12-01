@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-11-30 07:47:16 UTC
+# Gerado em 2026-12-01 01:43:50 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 316
+# Total de canais: 314
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -345,9 +345,6 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Adesso Tv" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/59113e5d8158d08327897fe8cd93394b.webp" group-title="Notícias",Adesso Tv
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Caraguá TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a866d989c5bdf80ebf3d8cc759d8e13b.webp" group-title="Notícias",Caraguá TV
-https://stmv5.samcast.com.br/cesarvieira8491/cesarvieira8491/playlist.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Giro TV News" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/64febaa2bf458ab08e49bc0147ae4d56.webp" group-title="Notícias",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 
@@ -644,9 +641,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/chunklist.m3u
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Aberta São Paulo" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b788e9a872fd5fc15bd800d7a7e24d5e.webp" group-title="Variedades",TV Aberta São Paulo
 https://br5093.streamingdevideo.com.br/tvaberto/tvaberto/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Tv Aldeia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/29a2d34a7175d55ebe0c3a98704cf3be.webp" group-title="Variedades",Tv Aldeia
-https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Alfenas" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/34f7a7a7d4b7571121b23db0cffd0b93.webp" group-title="Variedades",TV Alfenas
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15327/playlist/playlist.m3u8

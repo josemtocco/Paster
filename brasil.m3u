@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-12-13 04:16:26 UTC
+# Gerado em 2026-12-13 21:16:17 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 288
+# Total de canais: 287
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -674,9 +674,6 @@ https://video05.logicahost.com.br/tvgeral/tvgeral/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tv GRU Web" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cdf1d70775563c82db755b23081819ee.webp" group-title="Variedades",Tv GRU Web
 https://stmv7.samcast.com.br/rogerio1505/rogerio1505/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="TV Guarulhos" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6def3a6fb419b01e142b1cc710fd0886.webp" group-title="Variedades",TV Guarulhos
-https://br5093.streamingdevideo.com.br/tvguarulhos/tvguarulhos/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tv Hortolândia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/027a83608c52be4d2bc39aa74a7c5edc.webp" group-title="Variedades",Tv Hortolândia
 https://s1.tvr.ovh/video83070/video83070/playlist.m3u8

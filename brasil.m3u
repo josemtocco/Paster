@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-12-16 08:29:18 UTC
+# Gerado em 2026-12-16 20:59:51 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 281
+# Total de canais: 280
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -443,9 +443,6 @@ https://40gtv-aovivo.nuvemplay.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="7 TVS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/82b107fe290c6dc12c03ec758eb3f03d.webp" group-title="Variedades",7 TVS
 https://stmv1.samcast.com.br/beatpapo/beatpapo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Alternativa Web Tv Ivaí" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e134a59abd63476de1b308c959542330.webp" group-title="Variedades",Alternativa Web Tv Ivaí
-https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Amazon Sat" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2300eb25e4717c0ab191a457caa17b62.webp" group-title="Variedades",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8

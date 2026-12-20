@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-12-20 17:09:20 UTC
+# Gerado em 2026-12-20 21:25:32 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 269
+# Total de canais: 268
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -245,9 +245,6 @@ https://www.latinasat.com.br/hls/live/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tv Loading" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1d08352f33c92124373d9f3b0fcf2ef8.webp" group-title="Filmes",Tv Loading
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Tv Metropolitana Rio" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2322d929ab7c617fbab73beb02b6d7f7.webp" group-title="Filmes",Tv Metropolitana Rio
-https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV NBT" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dee1243c933082ee25e309ab91b54f4d.webp" group-title="Filmes",TV NBT
 https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8

@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-12-20 04:39:59 UTC
+# Gerado em 2026-12-20 11:57:22 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 273
+# Total de canais: 269
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -297,9 +297,6 @@ https://video07.logicahost.com.br/tvcidadeoeste/tvcidadeoeste/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tv Estudio Sertaneja" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a014611b55415f6fd5b9c380ab851536.webp" group-title="Música",Tv Estudio Sertaneja
 https://tv02.zas.media:1936/alvoradasertaneja/alvoradasertaneja/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tv Grande Natal" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/14c5a66a88c83606956bfad56ce0e085.webp" group-title="Música",Tv Grande Natal
-https://canalteste.duckdns.org:443/app/tvgrandenatalhdtv/llhls.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Tv Mix Belém 100.9 FM" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d816a0c1bc8706369b81d8a5fa2a80a6.webp" group-title="Música",Tv Mix Belém 100.9 FM
 https://tv02.zas.media:1936/mixbelem/mixbelem/playlist.m3u8
 
@@ -434,9 +431,6 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Canal 21" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a49ed969afb1090e69b831910bfb6b82.webp" group-title="Variedades",Canal 21
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Canal FDR" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8f3bc1db62373b3d9c259311f3f31be4.webp" group-title="Variedades",Canal FDR
-https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Canal Ricos" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f8a3fa9e42936215fde3bd04bb0f35a6.webp" group-title="Variedades",Canal Ricos
 https://a.cdni.live/tvcanalricos/tvcanalricos/playlist.m3u8
@@ -615,9 +609,6 @@ https://tvdescalvadosite.acessaradios.com.br/tvdescalvadosite/tvdescalvadosite.s
 #EXTINF:-1 tvg-id="" tvg-name="Tv Difusão" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/71840aa01ff032646ae01b3bb3a3e9c1.webp" group-title="Variedades",Tv Difusão
 https://tvdsite.acessaradios.com.br/tvdsite/tvdsite.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tv Educadora de Limeira" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3866d27e52559d1be7c755ebbbb7beab.webp" group-title="Variedades",Tv Educadora de Limeira
-https://v-us-01.wisestream.io/memfs/025f2a20-493f-4108-ba17-999ef477e4b2.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="Tv Espírita Do Paraná" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3b600878cd0711a5417b2e0b2162a451.webp" group-title="Variedades",Tv Espírita Do Paraná
 https://stmv.webtvninjas.com.br/rodney5548/rodney5548/playlist.m3u8
 
@@ -683,9 +674,6 @@ https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV Montanhesa" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d365417227e8d20195abd479d4094b3a.webp" group-title="Variedades",TV Montanhesa
 https://qfm.sistemasgerais.com.br/hlsm/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="TV NBN" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4085c5fcc451f6c960fca76df2e76f7e.webp" group-title="Variedades",TV NBN
-https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tv Nova Familia" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/53ecbe15c0afe52f3ebfee9491a843ec.webp" group-title="Variedades",Tv Nova Familia
 https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8

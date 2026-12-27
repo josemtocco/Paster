@@ -1,7 +1,7 @@
 #EXTM3U
-# Gerado em 2026-12-26 21:39:03 UTC
+# Gerado em 2026-12-27 05:21:32 UTC
 # Fonte: https://www.cxtv.com.br/tv/paises/tvs-brasil
-# Total de canais: 247
+# Total de canais: 246
 
 #EXTINF:-1 tvg-id="" tvg-name="Brasil Rural TV" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp" group-title="Agronegócio",Brasil Rural TV
 https://video11.logicahost.com.br/brtvmax/brtvmax/playlist.m3u8
@@ -689,9 +689,6 @@ https://a.cdni.live/redeverdes2288/redeverdes2288/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TV WTJMINAS" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9dfe5b5e040058ad579545aeae32fd53.webp" group-title="Variedades",TV WTJMINAS
 https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Tv Zoom" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bc219868ef198748764f83a44ca60eac.webp" group-title="Variedades",Tv Zoom
-https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="TVAltoJequi" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/66ec93b34ac6d58f0c91aac3db4a54a7.webp" group-title="Variedades",TVAltoJequi
 https://video08.logicahost.com.br/tvaltodojequi/tvaltodojequi/playlist.m3u8

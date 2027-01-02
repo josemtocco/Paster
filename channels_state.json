@@ -6,7 +6,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/442d0e9d16595bd786733d685f375b56.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/otaku-sign-tv",
-      "last_seen": "2027-01-01T19:41:32.680815+00:00"
+      "last_seen": "2027-01-02T05:44:54.413675+00:00"
     },
     "tv-loading": {
       "name": "Tv Loading",
@@ -14,7 +14,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1d08352f33c92124373d9f3b0fcf2ef8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-loading",
-      "last_seen": "2027-01-01T19:41:32.704757+00:00"
+      "last_seen": "2027-01-02T05:44:54.447278+00:00"
     },
     "tv-channel-network": {
       "name": "Tv Channel Network",
@@ -22,7 +22,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3e1cf45d955a59f31b70a2a4223e6556.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-channel-network",
-      "last_seen": "2027-01-01T19:41:32.949196+00:00"
+      "last_seen": "2027-01-02T05:44:55.058053+00:00"
     },
     "classique-tv": {
       "name": "Classique TV",
@@ -30,7 +30,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f032a160e2b4cbb9de8f0080b845c9ca.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/classique-tv",
-      "last_seen": "2027-01-01T19:41:32.973136+00:00"
+      "last_seen": "2027-01-02T05:44:55.091525+00:00"
     },
     "tv-latinasat": {
       "name": "TV Latinasat",
@@ -38,7 +38,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6d003b57380dc2a03fe8e21d3658848e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-latinasat",
-      "last_seen": "2027-01-01T19:41:33.401151+00:00"
+      "last_seen": "2027-01-02T05:44:55.497007+00:00"
     },
     "caravana-play": {
       "name": "Caravana Play",
@@ -46,7 +46,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/14bb184c151e53c2210b218fff80f69e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/caravana-play",
-      "last_seen": "2027-01-01T19:41:37.295187+00:00"
+      "last_seen": "2027-01-02T05:44:55.776819+00:00"
     },
     "lucas-tv": {
       "name": "Lucas Tv",
@@ -54,7 +54,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/30b5156f5206356ea7e928eedcbc7667.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/lucas-tv",
-      "last_seen": "2027-01-01T19:41:37.378425+00:00"
+      "last_seen": "2027-01-02T05:44:55.810148+00:00"
     },
     "anime-tv": {
       "name": "Anime Tv",
@@ -62,7 +62,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8e2460502f204b225c89d644e88153a8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/anime-tv",
-      "last_seen": "2027-01-01T19:41:37.402378+00:00"
+      "last_seen": "2027-01-02T05:44:55.843434+00:00"
     },
     "mega-tv": {
       "name": "Mega TV",
@@ -70,7 +70,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9bd1d2e18c2e6c9ca027b4dc639b3b02.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/mega-tv",
-      "last_seen": "2027-01-01T19:41:37.588603+00:00"
+      "last_seen": "2027-01-02T05:44:56.191338+00:00"
     },
     "iurd-tv": {
       "name": "TV Universal",
@@ -78,7 +78,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0c7cb5e3fd63664c893aeca217712b07.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/iurd-tv",
-      "last_seen": "2027-01-01T19:41:37.610312+00:00"
+      "last_seen": "2027-01-02T05:44:56.224082+00:00"
     },
     "cinepix-tv": {
       "name": "CinePIX TV",
@@ -86,7 +86,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/840254a95bac6a1f369b4d9641ef4dfa.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/cinepix-tv",
-      "last_seen": "2027-01-01T19:41:37.974540+00:00"
+      "last_seen": "2027-01-02T05:44:56.607854+00:00"
     },
     "rede-vida": {
       "name": "Rede Vida",
@@ -94,7 +94,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/85e5f6b6aa459a384730e3b520e1e728.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-vida",
-      "last_seen": "2027-01-01T19:41:38.086807+00:00"
+      "last_seen": "2027-01-02T05:44:56.780810+00:00"
     },
     "tv-aratu-sbt-bahia": {
       "name": "TV Aratu",
@@ -102,7 +102,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/58ef6f711bd4731bc5f0095f223b0fe0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-aratu-sbt-bahia",
-      "last_seen": "2027-01-01T19:41:38.307728+00:00"
+      "last_seen": "2027-01-02T05:44:57.060057+00:00"
     },
     "tv-a-critica": {
       "name": "TV A Crítica",
@@ -110,7 +110,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/069153afeabc056a84104f0902ae19e1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-a-critica",
-      "last_seen": "2027-01-01T19:41:38.343265+00:00"
+      "last_seen": "2027-01-02T05:44:57.108268+00:00"
     },
     "tv-nbt": {
       "name": "TV NBT",
@@ -118,7 +118,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dee1243c933082ee25e309ab91b54f4d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-nbt",
-      "last_seen": "2027-01-01T19:41:38.450292+00:00"
+      "last_seen": "2027-01-02T05:44:57.262474+00:00"
     },
     "filmrise-series-gratuitas": {
       "name": "FilmRise Séries Gratuitas",
@@ -126,7 +126,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d14f93731e74194bccfccf86df7e019f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/filmrise-series-gratuitas",
-      "last_seen": "2027-01-01T19:41:38.641065+00:00"
+      "last_seen": "2027-01-02T05:44:57.491170+00:00"
     },
     "tv-one": {
       "name": "TV ONE",
@@ -134,7 +134,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e6d3c0b09c4da55520dde4ad36c1c3b5.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-one",
-      "last_seen": "2027-01-01T19:41:39.319165+00:00"
+      "last_seen": "2027-01-02T05:44:58.084567+00:00"
     },
     "vintage-tv": {
       "name": "Vintage Tv",
@@ -142,7 +142,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1e7e289ab5c66e67ad623c5a1bec9f75.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/vintage-tv",
-      "last_seen": "2027-01-01T19:41:39.833956+00:00"
+      "last_seen": "2027-01-02T05:44:58.664709+00:00"
     },
     "rede-mais-familia": {
       "name": "Rede Mais Família",
@@ -150,7 +150,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7bb03f2570993c82583a8ce9f2e1a4c4.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-mais-familia",
-      "last_seen": "2027-01-01T19:41:40.515672+00:00"
+      "last_seen": "2027-01-02T05:44:59.408428+00:00"
     },
     "tv-pai-eterno": {
       "name": "TV Pai Eterno",
@@ -158,7 +158,7 @@
       "category": "Católica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cbcbd850001e26fc5a8e03f879749644.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-pai-eterno",
-      "last_seen": "2027-01-01T19:41:40.653108+00:00"
+      "last_seen": "2027-01-02T05:44:59.555878+00:00"
     },
     "wording-tv": {
       "name": "Wording Tv",
@@ -166,7 +166,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/26abdb540125e646038f21b36e12639f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/wording-tv",
-      "last_seen": "2027-01-01T19:41:41.623766+00:00"
+      "last_seen": "2027-01-02T05:45:00.470389+00:00"
     },
     "canal-goat": {
       "name": "Canal GOAT",
@@ -174,7 +174,7 @@
       "category": "Esportes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/efbce3d839ed87682745ad0899bc2066.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-goat",
-      "last_seen": "2027-01-01T19:41:41.779886+00:00"
+      "last_seen": "2027-01-02T05:45:00.646140+00:00"
     },
     "grjngo": {
       "name": "Grjngo",
@@ -182,7 +182,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/51c413ead0e8c87add0d495e338d83e2.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/grjngo",
-      "last_seen": "2027-01-01T19:41:41.941471+00:00"
+      "last_seen": "2027-01-02T05:45:00.855054+00:00"
     },
     "tv-manchete": {
       "name": "Tv Manchete",
@@ -190,7 +190,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/44fae4d3394877ed0880e78b4563450d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-manchete",
-      "last_seen": "2027-01-01T19:41:42.070665+00:00"
+      "last_seen": "2027-01-02T05:45:00.998045+00:00"
     },
     "tv-sepiol": {
       "name": "Tv Sepiol",
@@ -198,7 +198,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b20a1e33ee83dad97be518f188c831d8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sepiol",
-      "last_seen": "2027-01-01T19:41:42.199338+00:00"
+      "last_seen": "2027-01-02T05:45:01.186996+00:00"
     },
     "runtime": {
       "name": "Runtime",
@@ -206,7 +206,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cd6b5dd8f0aa8191dc9869fb54dc5886.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/runtime",
-      "last_seen": "2027-01-01T19:41:42.301149+00:00"
+      "last_seen": "2027-01-02T05:45:01.270504+00:00"
     },
     "tv-aparecida": {
       "name": "TV Aparecida",
@@ -214,7 +214,7 @@
       "category": "Católica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/59185e7c084459e7a3d5d726f86aa2c7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-aparecida",
-      "last_seen": "2027-01-01T19:41:42.990889+00:00"
+      "last_seen": "2027-01-02T05:45:02.010712+00:00"
     },
     "sony-one-shark-tank-brasil": {
       "name": "Sony One Shark Tank",
@@ -222,7 +222,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d1ccb100fb163791ff314b91c0c3678f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sony-one-shark-tank-brasil",
-      "last_seen": "2027-01-01T19:41:43.285469+00:00"
+      "last_seen": "2027-01-02T05:45:02.197723+00:00"
     },
     "tv-sonata": {
       "name": "TV Sonata",
@@ -230,7 +230,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d4c57d1d109372f3fac1e91b0a0f7086.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sonata",
-      "last_seen": "2027-01-01T19:41:43.953607+00:00"
+      "last_seen": "2027-01-02T05:45:02.793035+00:00"
     },
     "sim-tv-record-news-es": {
       "name": "Record News ES",
@@ -238,7 +238,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/147ff2219e6df6d1db28d26830d1de5e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sim-tv-record-news-es",
-      "last_seen": "2027-01-01T19:41:44.139128+00:00"
+      "last_seen": "2027-01-02T05:45:02.940830+00:00"
     },
     "tv-arena-djs": {
       "name": "Tv Arena Djs",
@@ -246,7 +246,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c3df6e91d9d87e75939c42a6bbec3d6c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-arena-djs",
-      "last_seen": "2027-01-01T19:41:46.842452+00:00"
+      "last_seen": "2027-01-02T05:45:04.171083+00:00"
     },
     "rede-minas": {
       "name": "Rede Minas",
@@ -254,7 +254,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/96ed4934fbcf5351314bfabfd78a976c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-minas",
-      "last_seen": "2027-01-01T19:41:48.079197+00:00"
+      "last_seen": "2027-01-02T05:45:05.071830+00:00"
     },
     "tv-max-90": {
       "name": "Tv Max 90",
@@ -262,7 +262,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3ee991ca94a5ffc2c899ec9f62e5d58b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-max-90",
-      "last_seen": "2027-01-01T19:41:48.237532+00:00"
+      "last_seen": "2027-01-02T05:45:05.239627+00:00"
     },
     "classique-tv-series-1": {
       "name": "Classique Tv Séries 1",
@@ -270,7 +270,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2facd9de3a888b8015197f7e7adfb318.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/classique-tv-series-1",
-      "last_seen": "2027-01-01T19:41:48.358486+00:00"
+      "last_seen": "2027-01-02T05:45:05.383225+00:00"
     },
     "tv-aperipe": {
       "name": "TV Aperipê (Cultura SE)",
@@ -278,7 +278,7 @@
       "category": "Educativos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e8034fe53848334e1612e171ad08910d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-aperipe",
-      "last_seen": "2027-01-01T19:41:50.163260+00:00"
+      "last_seen": "2027-01-02T05:45:06.631593+00:00"
     },
     "runtime-crime": {
       "name": "Runtime Crime",
@@ -286,7 +286,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ae540b891b4a0d073b39ae0bb693f5c3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/runtime-crime",
-      "last_seen": "2027-01-01T19:41:50.250252+00:00"
+      "last_seen": "2027-01-02T05:45:06.744443+00:00"
     },
     "rede-utv": {
       "name": "Rede UTV",
@@ -294,7 +294,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/74a615920288577b11ec8ae78badf28b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-utv",
-      "last_seen": "2027-01-01T19:41:50.657579+00:00"
+      "last_seen": "2027-01-02T05:45:07.365819+00:00"
     },
     "sony-one-emocoes": {
       "name": "Sony One Emoções",
@@ -302,7 +302,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a314b7e30030089dbb174ed79458610d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sony-one-emocoes",
-      "last_seen": "2027-01-01T19:41:50.817258+00:00"
+      "last_seen": "2027-01-02T05:45:07.567898+00:00"
     },
     "tv-marajoara": {
       "name": "TV Marajoara",
@@ -310,7 +310,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1f78c1c51ebc3ce8018528eb5a634646.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-marajoara",
-      "last_seen": "2027-01-01T19:41:51.636789+00:00"
+      "last_seen": "2027-01-02T05:45:08.386275+00:00"
     },
     "tv-pampa": {
       "name": "TV Pampa (Rede TV RS)",
@@ -318,7 +318,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/65d9059a562708573579342225f53e0b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-pampa",
-      "last_seen": "2027-01-01T19:41:52.326445+00:00"
+      "last_seen": "2027-01-02T05:45:09.120937+00:00"
     },
     "gospel-movie-tv": {
       "name": "Gospel Movie TV",
@@ -326,7 +326,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9ec2c361a5ce07ba0f7987bcd36dbb1d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/gospel-movie-tv",
-      "last_seen": "2027-01-01T19:41:52.409764+00:00"
+      "last_seen": "2027-01-02T05:45:09.263653+00:00"
     },
     "trace-brazuca": {
       "name": "Trace Brazuca",
@@ -334,7 +334,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6983af07687a9604b1142c1967f5bcbc.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/trace-brazuca",
-      "last_seen": "2027-01-01T19:41:52.600693+00:00"
+      "last_seen": "2027-01-02T05:45:09.447607+00:00"
     },
     "run-time-comedia": {
       "name": "Runtime Comédia",
@@ -342,7 +342,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d8e9cfe9b910731a2ba29ede0a63cacd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/run-time-comedia",
-      "last_seen": "2027-01-01T19:41:52.777009+00:00"
+      "last_seen": "2027-01-02T05:45:09.618561+00:00"
     },
     "rede-live-tv": {
       "name": "Rede Live TV",
@@ -350,7 +350,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/999c52793648ce90e37a4427b221d4a7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-live-tv",
-      "last_seen": "2027-01-01T19:41:57.242794+00:00"
+      "last_seen": "2027-01-02T05:45:15.160395+00:00"
     },
     "tv-brasil-internacional": {
       "name": "TV Brasil Internacional",
@@ -358,7 +358,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b1b4e422cd08cb8c4deb0c80910b4f8c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-brasil-internacional",
-      "last_seen": "2027-01-01T19:41:58.142797+00:00"
+      "last_seen": "2027-01-02T05:45:16.262869+00:00"
     },
     "sft-combat": {
       "name": "SFT Combat",
@@ -366,7 +366,7 @@
       "category": "Esportes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e52e4eb2683190b28d72dd3f8aeb35d1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sft-combat",
-      "last_seen": "2027-01-01T19:41:58.298733+00:00"
+      "last_seen": "2027-01-02T05:45:16.474808+00:00"
     },
     "puc-tv-goias": {
       "name": "PUC TV",
@@ -374,7 +374,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2e458318cc2e59266b35a20a154990f0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/puc-tv-goias",
-      "last_seen": "2027-01-01T19:41:58.892906+00:00"
+      "last_seen": "2027-01-02T05:45:17.111649+00:00"
     },
     "tv-templo": {
       "name": "Tv Templo",
@@ -382,7 +382,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/34525194fbe238dab8d29fd301d63212.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-templo",
-      "last_seen": "2027-01-01T19:41:59.110158+00:00"
+      "last_seen": "2027-01-02T05:45:17.289012+00:00"
     },
     "gospel-music-television": {
       "name": "Gospel Music Television",
@@ -390,7 +390,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5cfae87cb8a191172ff08ff1b13c3c05.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/gospel-music-television",
-      "last_seen": "2027-01-01T19:41:59.219735+00:00"
+      "last_seen": "2027-01-02T05:45:17.402914+00:00"
     },
     "animax": {
       "name": "Animax",
@@ -398,7 +398,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e015a80a3d45e6087556b4e4556e08cb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/animax",
-      "last_seen": "2027-01-01T19:41:59.244977+00:00"
+      "last_seen": "2027-01-02T05:45:17.436174+00:00"
     },
     "tv-mon": {
       "name": "TV MON",
@@ -406,7 +406,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0048ba30afe4808a9a7ed1722c22b994.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mon",
-      "last_seen": "2027-01-01T19:41:59.905000+00:00"
+      "last_seen": "2027-01-02T05:45:18.172507+00:00"
     },
     "canal-educacao": {
       "name": "Canal Educação",
@@ -414,7 +414,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9555742ee550df88b88bf98f5967593c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-educacao",
-      "last_seen": "2027-01-01T19:42:00.331971+00:00"
+      "last_seen": "2027-01-02T05:45:18.729458+00:00"
     },
     "cindie-lite": {
       "name": "Cindie Lite",
@@ -422,7 +422,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/42ad5ffc09cbd3ffd6139d6fcfa234f6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/cindie-lite",
-      "last_seen": "2027-01-01T19:42:00.513722+00:00"
+      "last_seen": "2027-01-02T05:45:19.071419+00:00"
     },
     "runtime-familia-pt": {
       "name": "Runtime Família",
@@ -430,7 +430,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a81de2ad139464cf76f231a06ccb4b89.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/runtime-familia-pt",
-      "last_seen": "2027-01-01T19:42:00.616681+00:00"
+      "last_seen": "2027-01-02T05:45:19.222289+00:00"
     },
     "runtime-romance": {
       "name": "Runtime Romance",
@@ -438,7 +438,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1ea9adf10302b28a94cb0d0b88537f2f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/runtime-romance",
-      "last_seen": "2027-01-01T19:42:00.684524+00:00"
+      "last_seen": "2027-01-02T05:45:19.360522+00:00"
     },
     "canal-21-sp": {
       "name": "Canal 21",
@@ -446,7 +446,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a49ed969afb1090e69b831910bfb6b82.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-21-sp",
-      "last_seen": "2027-01-01T19:42:00.706749+00:00"
+      "last_seen": "2027-01-02T05:45:19.393151+00:00"
     },
     "vivax-tv": {
       "name": "Vivax Tv",
@@ -454,7 +454,7 @@
       "category": "Agronegócio",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/db5202e859e571d99d9e896f7fd3ad45.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/vivax-tv",
-      "last_seen": "2027-01-01T19:42:01.429103+00:00"
+      "last_seen": "2027-01-02T05:45:20.307109+00:00"
     },
     "tv-com-santos": {
       "name": "TVCOM Santos",
@@ -462,7 +462,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/22c4684dcb029a902678e98ba9a7f67d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-com-santos",
-      "last_seen": "2027-01-01T19:42:02.135540+00:00"
+      "last_seen": "2027-01-02T05:45:21.061786+00:00"
     },
     "tv-mais-brasil": {
       "name": "Tv Mais",
@@ -470,7 +470,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/99952bc10e0b9a0eeb6f47cbf054a87e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-brasil",
-      "last_seen": "2027-01-01T19:42:06.106932+00:00"
+      "last_seen": "2027-01-02T05:45:21.585523+00:00"
     },
     "tv-nbr": {
       "name": "TV Brasil 2",
@@ -478,7 +478,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/31032afb0ddcda240d10e0de80793302.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-nbr",
-      "last_seen": "2027-01-01T19:42:07.002945+00:00"
+      "last_seen": "2027-01-02T05:45:22.663084+00:00"
     },
     "mytime-movie-network-brasil": {
       "name": "MyTime Movie Network -",
@@ -486,7 +486,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f6652061e12b0246ef228236f06fa5f1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/mytime-movie-network-brasil",
-      "last_seen": "2027-01-01T19:42:07.175667+00:00"
+      "last_seen": "2027-01-02T05:45:22.886891+00:00"
     },
     "tv-novo-tempo": {
       "name": "TV Novo Tempo",
@@ -494,7 +494,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8aee277c6f0b673837d4a25a9109a177.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-novo-tempo",
-      "last_seen": "2027-01-01T19:42:07.463091+00:00"
+      "last_seen": "2027-01-02T05:45:23.067043+00:00"
     },
     "demais-tv": {
       "name": "D + TV (Demais TV)",
@@ -502,7 +502,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5a0ca2ab1c68adcde7bf577af87071b8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/demais-tv",
-      "last_seen": "2027-01-01T19:42:08.073271+00:00"
+      "last_seen": "2027-01-02T05:45:23.746456+00:00"
     },
     "nova-barreiros-web-tv": {
       "name": "Nova Barreiros Web Tv",
@@ -510,7 +510,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8563fbe715e6343e6aec4e59aea378d5.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/nova-barreiros-web-tv",
-      "last_seen": "2027-01-01T19:42:08.190463+00:00"
+      "last_seen": "2027-01-02T05:45:23.890882+00:00"
     },
     "tv-sao-raimundo": {
       "name": "Tv São Raimundo",
@@ -518,7 +518,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/eb1538f8a908c5aad023c2e87021d302.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sao-raimundo",
-      "last_seen": "2027-01-01T19:42:12.070199+00:00"
+      "last_seen": "2027-01-02T05:45:29.717576+00:00"
     },
     "tv-montanhesa": {
       "name": "TV Montanhesa",
@@ -526,7 +526,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d365417227e8d20195abd479d4094b3a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-montanhesa",
-      "last_seen": "2027-01-01T19:42:12.718843+00:00"
+      "last_seen": "2027-01-02T05:45:30.397799+00:00"
     },
     "tv-sertao-petrolina": {
       "name": "TV Sertão Petrolina",
@@ -534,7 +534,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e0283ab6ed2fbdec30e5dc9dae5757a7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sertao-petrolina",
-      "last_seen": "2027-01-01T19:42:13.313957+00:00"
+      "last_seen": "2027-01-02T05:45:31.033020+00:00"
     },
     "mundo-tv": {
       "name": "Rede Mundo TV",
@@ -542,7 +542,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/95991931dd00f864599436d08a764d7d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/mundo-tv",
-      "last_seen": "2027-01-01T19:42:13.859416+00:00"
+      "last_seen": "2027-01-02T05:45:31.619655+00:00"
     },
     "tv-cidade-oeste": {
       "name": "TV Cidade Oeste",
@@ -550,7 +550,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/88d1bef4ca8b751ad6f20d19230fd9b6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-oeste",
-      "last_seen": "2027-01-01T19:42:13.966887+00:00"
+      "last_seen": "2027-01-02T05:45:31.733736+00:00"
     },
     "tv-cafe": {
       "name": "Tv Café Viola",
@@ -558,7 +558,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0b6938caab5a9e3590c4387c890c0492.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-cafe",
-      "last_seen": "2027-01-01T19:42:14.174512+00:00"
+      "last_seen": "2027-01-02T05:45:31.972618+00:00"
     },
     "tv-central-do-brasil": {
       "name": "Tv Central do",
@@ -566,7 +566,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1b5d0e51aff223fdae319dfbeed2a023.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-central-do-brasil",
-      "last_seen": "2027-01-01T19:42:14.628785+00:00"
+      "last_seen": "2027-01-02T05:45:32.563132+00:00"
     },
     "tv-web-sul-bahia": {
       "name": "Tv Web Sul Bahia",
@@ -574,7 +574,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/058cd9895dee470bbd8bcc63b8ea837a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-web-sul-bahia",
-      "last_seen": "2027-01-01T19:42:15.429750+00:00"
+      "last_seen": "2027-01-02T05:45:33.385805+00:00"
     },
     "tv-diario-do-sertao": {
       "name": "TV Diário Do Sertão",
@@ -582,7 +582,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/060dffc84216523aea0a7f765ec52285.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-diario-do-sertao",
-      "last_seen": "2027-01-01T19:42:15.779162+00:00"
+      "last_seen": "2027-01-02T05:45:33.736656+00:00"
     },
     "tvc-16": {
       "name": "TVC 16 - Tv Cidade Petrópolis",
@@ -590,7 +590,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/00bb19faeb0ea5b2ca8adcfcbaa1249c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvc-16",
-      "last_seen": "2027-01-01T19:42:16.456299+00:00"
+      "last_seen": "2027-01-02T05:45:34.333695+00:00"
     },
     "tvcb-digital": {
       "name": "TVCB Digital",
@@ -598,7 +598,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5352cb60b23156b3fd4aa080b781b2d8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvcb-digital",
-      "last_seen": "2027-01-01T19:42:16.920551+00:00"
+      "last_seen": "2027-01-02T05:45:34.844878+00:00"
     },
     "tv-caruaru": {
       "name": "TV Caruaru",
@@ -606,7 +606,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/000bc231c9fa000f01b251d77030e7a1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-caruaru",
-      "last_seen": "2027-01-01T19:42:17.292195+00:00"
+      "last_seen": "2027-01-02T05:45:35.234245+00:00"
     },
     "canal-bem-melhor": {
       "name": "Canal Bem Melhor",
@@ -614,7 +614,7 @@
       "category": "Culinária",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/966ed8bebb6bda4c79ddb408dd776d58.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-bem-melhor",
-      "last_seen": "2027-01-01T19:42:17.426189+00:00"
+      "last_seen": "2027-01-02T05:45:35.379064+00:00"
     },
     "sessao-trash": {
       "name": "Sessão Trash",
@@ -622,7 +622,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/18848a63594b3a990cf008bf2f9dfd6d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sessao-trash",
-      "last_seen": "2027-01-01T19:42:17.854800+00:00"
+      "last_seen": "2027-01-02T05:45:35.808878+00:00"
     },
     "crime-e-investigacao": {
       "name": "Crime e Investigação",
@@ -630,7 +630,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2cdebe5a7f3e743571feecafe10aa023.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/crime-e-investigacao",
-      "last_seen": "2027-01-01T19:42:17.930304+00:00"
+      "last_seen": "2027-01-02T05:45:35.908947+00:00"
     },
     "tv-gaucha": {
       "name": "TV Gaúcha",
@@ -638,7 +638,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0bc9a603f9b942e63419626cf1f98bea.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-gaucha",
-      "last_seen": "2027-01-01T19:42:27.837031+00:00"
+      "last_seen": "2027-01-02T05:45:36.183510+00:00"
     },
     "tvr-tv-regional-paulista": {
       "name": "TVR - Tv Regional Paulista",
@@ -646,7 +646,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6c6caecb84bf23336169d45168c46e51.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvr-tv-regional-paulista",
-      "last_seen": "2027-01-01T19:42:29.101540+00:00"
+      "last_seen": "2027-01-02T05:45:40.921815+00:00"
     },
     "tv-novo-milenio": {
       "name": "Tv Novo Milênio",
@@ -654,7 +654,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4336ae3d904a81fd626e9039a5e4a75c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-novo-milenio",
-      "last_seen": "2027-01-01T19:42:29.233010+00:00"
+      "last_seen": "2027-01-02T05:45:41.061675+00:00"
     },
     "tv-mais-ms": {
       "name": "Tv Mais MS",
@@ -662,7 +662,7 @@
       "category": "Agronegócio",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dac1c22593d80087e5b4714286ae6438.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-ms",
-      "last_seen": "2027-01-01T19:42:29.317423+00:00"
+      "last_seen": "2027-01-02T05:45:41.180273+00:00"
     },
     "redevida-caxias": {
       "name": "RedeVida Caxias",
@@ -670,7 +670,7 @@
       "category": "Católica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e8460a2dc1d7151ae5bf9ac7041b12b0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/redevida-caxias",
-      "last_seen": "2027-01-01T19:42:29.518187+00:00"
+      "last_seen": "2027-01-02T05:45:41.433868+00:00"
     },
     "livre-tv": {
       "name": "Livre TV",
@@ -678,7 +678,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a80e62c4aee6444ca7551dc6ebc79ad2.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/livre-tv",
-      "last_seen": "2027-01-01T19:42:30.210051+00:00"
+      "last_seen": "2027-01-02T05:45:41.881696+00:00"
     },
     "top-mix-tv-filmes": {
       "name": "Top Mix Tv Filmes",
@@ -686,7 +686,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c2756e6ae8adbd01291e9c5dda56f0e3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/top-mix-tv-filmes",
-      "last_seen": "2027-01-01T19:42:30.344249+00:00"
+      "last_seen": "2027-01-02T05:45:42.026509+00:00"
     },
     "tv-santa": {
       "name": "Tv Santa",
@@ -694,7 +694,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fa1544ed5fba6c87d30942a1669cd69f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-santa",
-      "last_seen": "2027-01-01T19:42:31.023309+00:00"
+      "last_seen": "2027-01-02T05:45:42.611162+00:00"
     },
     "tv-mix-belem-100-9-fm": {
       "name": "Tv Mix Belém 100.9 FM",
@@ -702,7 +702,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d816a0c1bc8706369b81d8a5fa2a80a6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mix-belem-100-9-fm",
-      "last_seen": "2027-01-01T19:42:31.801425+00:00"
+      "last_seen": "2027-01-02T05:45:43.635606+00:00"
     },
     "tv-adorador-gospel": {
       "name": "Tv Adorador Gospel",
@@ -710,7 +710,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c50659beeacb05f3655fabb042cd8331.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-adorador-gospel",
-      "last_seen": "2027-01-01T19:42:31.851221+00:00"
+      "last_seen": "2027-01-02T05:45:46.278882+00:00"
     },
     "cbtv-ceara": {
       "name": "CBTV",
@@ -718,7 +718,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/47ec12d09f350909715c17ac45ba6139.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/cbtv-ceara",
-      "last_seen": "2027-01-01T19:42:32.463130+00:00"
+      "last_seen": "2027-01-02T05:45:46.938343+00:00"
     },
     "betelhost-sertanejo": {
       "name": "Betelhost Sertanejo",
@@ -726,7 +726,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/14f78c12455985e5cbf463c78890dfdb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/betelhost-sertanejo",
-      "last_seen": "2027-01-01T19:42:32.483175+00:00"
+      "last_seen": "2027-01-02T05:45:47.195223+00:00"
     },
     "tvc-ourinhos": {
       "name": "TVC Ourinhos",
@@ -734,7 +734,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/de686c104e47164ada190ac1ea2ab2a5.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvc-ourinhos",
-      "last_seen": "2027-01-01T19:42:32.617922+00:00"
+      "last_seen": "2027-01-02T05:45:47.339725+00:00"
     },
     "web-tv-escriba-do-amapa": {
       "name": "Web Tv Escriba do Amapá",
@@ -742,7 +742,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c7c2b64597645408003c7ad408e23931.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-escriba-do-amapa",
-      "last_seen": "2027-01-01T19:42:32.667739+00:00"
+      "last_seen": "2027-01-02T05:45:49.905580+00:00"
     },
     "z-nation-em-portugues": {
       "name": "Z Nation em Português",
@@ -750,7 +750,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e9bdba7cd2d7a678a97e766b186068e4.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/z-nation-em-portugues",
-      "last_seen": "2027-01-01T19:42:32.783917+00:00"
+      "last_seen": "2027-01-02T05:45:50.028215+00:00"
     },
     "tv-opcao": {
       "name": "Tv Opção",
@@ -758,7 +758,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c5821f37b7c34b76529c85902cbf6322.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-opcao",
-      "last_seen": "2027-01-01T19:42:33.381927+00:00"
+      "last_seen": "2027-01-02T05:45:51.978239+00:00"
     },
     "tv-precabura": {
       "name": "TV Precabura",
@@ -766,7 +766,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ec495bc0859187ccc51edb8eb39a9faa.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-precabura",
-      "last_seen": "2027-01-01T19:42:33.568670+00:00"
+      "last_seen": "2027-01-02T05:45:52.228715+00:00"
     },
     "tv-gru-web": {
       "name": "Tv GRU Web",
@@ -774,7 +774,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cdf1d70775563c82db755b23081819ee.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-gru-web",
-      "last_seen": "2027-01-01T19:42:34.156585+00:00"
+      "last_seen": "2027-01-02T05:45:52.864273+00:00"
     },
     "tv-itaipuacu-web": {
       "name": "Tv Itaipuaçu Web",
@@ -782,7 +782,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3aa5da26ba23c6915b436289cc14de09.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-itaipuacu-web",
-      "last_seen": "2027-01-01T19:42:34.915825+00:00"
+      "last_seen": "2027-01-02T05:45:53.416099+00:00"
     },
     "tv-difusao": {
       "name": "Tv Difusão",
@@ -790,7 +790,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/71840aa01ff032646ae01b3bb3a3e9c1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-difusao",
-      "last_seen": "2027-01-01T19:42:35.360884+00:00"
+      "last_seen": "2027-01-02T05:45:53.876724+00:00"
     },
     "tv-teen-net": {
       "name": "TV Teen Net",
@@ -798,7 +798,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1516ed8bc7c4e6c7586e26b97a4d0a02.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-teen-net",
-      "last_seen": "2027-01-01T19:42:35.569122+00:00"
+      "last_seen": "2027-01-02T05:45:54.133746+00:00"
     },
     "tv-plug": {
       "name": "Tv Plug",
@@ -806,7 +806,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b678718f40ca21d0202c7fcb6e876670.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-plug",
-      "last_seen": "2027-01-01T19:42:36.918863+00:00"
+      "last_seen": "2027-01-02T05:45:54.396916+00:00"
     },
     "tv-jampa-jovens": {
       "name": "Tv Jampa Jovens",
@@ -814,7 +814,7 @@
       "category": "Educativos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c514330e45c94d17fb9ccebef491a523.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-jampa-jovens",
-      "last_seen": "2027-01-01T19:42:37.130552+00:00"
+      "last_seen": "2027-01-02T05:45:54.622273+00:00"
     },
     "tv-reconcavo": {
       "name": "Tv Reconcavo",
@@ -822,7 +822,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a6fbbf53e957d0ce55d26981cac7893d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-reconcavo",
-      "last_seen": "2027-01-01T19:42:37.830567+00:00"
+      "last_seen": "2027-01-02T05:45:55.205557+00:00"
     },
     "assim-e-portugal-tv": {
       "name": "Assim é Portugal Tv",
@@ -830,7 +830,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f56f3131705a25c9cf2d36f50b56b703.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/assim-e-portugal-tv",
-      "last_seen": "2027-01-01T19:42:37.967923+00:00"
+      "last_seen": "2027-01-02T05:45:55.349946+00:00"
     },
     "tv-boqueirao": {
       "name": "TV Boqueirão",
@@ -838,7 +838,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a727b67cbcd3f6644f083c1f3e84468f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-boqueirao",
-      "last_seen": "2027-01-01T19:42:38.182519+00:00"
+      "last_seen": "2027-01-02T05:45:55.459820+00:00"
     },
     "tv-rio-preto": {
       "name": "Tv Rio Preto",
@@ -846,7 +846,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4e069194b899c6a290cd99c0f823a6a0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-rio-preto",
-      "last_seen": "2027-01-01T19:42:38.871577+00:00"
+      "last_seen": "2027-01-02T05:45:56.062160+00:00"
     },
     "tv-amplitude-juara": {
       "name": "Tv Amplitude Juara",
@@ -854,7 +854,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/febb91154ae6048299c025bdecc09d38.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juara",
-      "last_seen": "2027-01-01T19:42:39.622520+00:00"
+      "last_seen": "2027-01-02T05:45:56.916922+00:00"
     },
     "super-marajoara": {
       "name": "Super Marajoara 89,9 FM",
@@ -862,7 +862,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5b23f0b7a7eef132668cb315e1dd2ac0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/super-marajoara",
-      "last_seen": "2027-01-01T19:42:40.366666+00:00"
+      "last_seen": "2027-01-02T05:45:57.735361+00:00"
     },
     "tv-ponta-verde": {
       "name": "Tv Ponta Verde",
@@ -870,7 +870,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c1836573ec9dea00de78e37ad80878f3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-ponta-verde",
-      "last_seen": "2027-01-01T19:42:41.060894+00:00"
+      "last_seen": "2027-01-02T05:45:58.480234+00:00"
     },
     "tv-passo-fundo": {
       "name": "Tv Passo Fundo",
@@ -878,7 +878,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b55cbd4b87030efad00a1fef55f1fe90.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-passo-fundo",
-      "last_seen": "2027-01-01T19:42:41.215421+00:00"
+      "last_seen": "2027-01-02T05:45:58.635035+00:00"
     },
     "seven-tv": {
       "name": "Seven Tv",
@@ -886,7 +886,7 @@
       "category": "Seriados",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fefcf3b386ea10a094e6b47296037f8f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/seven-tv",
-      "last_seen": "2027-01-01T19:42:41.294364+00:00"
+      "last_seen": "2027-01-02T05:45:58.740773+00:00"
     },
     "etv-tv-educativa": {
       "name": "TVE Ponta Grossa",
@@ -894,7 +894,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/da2de44e3352e21b54fad7bd68de498d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/etv-tv-educativa",
-      "last_seen": "2027-01-01T19:42:42.013366+00:00"
+      "last_seen": "2027-01-02T05:45:59.521897+00:00"
     },
     "tv-avivando-nacoes": {
       "name": "Tv Avivando Nações",
@@ -902,7 +902,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0579c7a5ad75d73104244131bfb40921.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-avivando-nacoes",
-      "last_seen": "2027-01-01T19:42:42.150927+00:00"
+      "last_seen": "2027-01-02T05:45:59.666762+00:00"
     },
     "rede-blitz-tv": {
       "name": "Rede Blitz Tv",
@@ -910,7 +910,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4f88b232b9f31b0bdb9cda6d0330fb75.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-blitz-tv",
-      "last_seen": "2027-01-01T19:42:42.836882+00:00"
+      "last_seen": "2027-01-02T05:46:00.270029+00:00"
     },
     "tv-master": {
       "name": "TV Master",
@@ -918,7 +918,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fdd0948bea9bc81f816826f72c6617b3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-master",
-      "last_seen": "2027-01-01T19:42:43.605265+00:00"
+      "last_seen": "2027-01-02T05:46:01.249539+00:00"
     },
     "web-tv-alternativa": {
       "name": "Web Tv Alternativa",
@@ -926,7 +926,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/61759992b087916c9403330b8c7136cd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-alternativa",
-      "last_seen": "2027-01-01T19:42:43.742417+00:00"
+      "last_seen": "2027-01-02T05:46:01.394472+00:00"
     },
     "fuel-tv-brasil": {
       "name": "FUEL TV",
@@ -934,7 +934,7 @@
       "category": "Esportes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fe1baa41af31c250cbd15b75dc047abd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/fuel-tv-brasil",
-      "last_seen": "2027-01-01T19:42:43.962438+00:00"
+      "last_seen": "2027-01-02T05:46:01.640527+00:00"
     },
     "canal-solo-fertil": {
       "name": "Canal Solo Fértil",
@@ -942,7 +942,7 @@
       "category": "Agronegócio",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ee0925d20ba168e94efefb495e58f103.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-solo-fertil",
-      "last_seen": "2027-01-01T19:42:44.796742+00:00"
+      "last_seen": "2027-01-02T05:46:02.529088+00:00"
     },
     "yeeah-tv": {
       "name": "Yeeaah! TV",
@@ -950,7 +950,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/09f64a3c475cfe34a670c37e6b0c724f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/yeeah-tv",
-      "last_seen": "2027-01-01T19:42:45.016739+00:00"
+      "last_seen": "2027-01-02T05:46:02.639282+00:00"
     },
     "tv-aventura": {
       "name": "Tv Aventura",
@@ -958,7 +958,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8608aa87699ae7d41ed6c58dafd91b3d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-aventura",
-      "last_seen": "2027-01-01T19:42:45.971261+00:00"
+      "last_seen": "2027-01-02T05:46:03.572286+00:00"
     },
     "nova-era-tv": {
       "name": "Nova Era TV",
@@ -966,7 +966,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7faf25d0fff391c39eb21e2374503e89.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/nova-era-tv",
-      "last_seen": "2027-01-01T19:42:46.093745+00:00"
+      "last_seen": "2027-01-02T05:46:03.717526+00:00"
     },
     "toon-goggles-em-portugues": {
       "name": "Toon Goggles em português",
@@ -974,7 +974,7 @@
       "category": "Desenhos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/472dd450bc628e36434b6c599e6cb664.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/toon-goggles-em-portugues",
-      "last_seen": "2027-01-01T19:42:46.480261+00:00"
+      "last_seen": "2027-01-02T05:46:03.912521+00:00"
     },
     "tv-rio-madeira": {
       "name": "TV Rio Madeira",
@@ -982,7 +982,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ccf6e7c8a1cd21165ad355cd2bc6d58c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-rio-madeira",
-      "last_seen": "2027-01-01T19:42:46.596503+00:00"
+      "last_seen": "2027-01-02T05:46:04.026409+00:00"
     },
     "tvideonews": {
       "name": "TVídeoNews",
@@ -990,7 +990,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/58399bd0987147a2d4380e3a8cdbee1c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvideonews",
-      "last_seen": "2027-01-01T19:42:46.736717+00:00"
+      "last_seen": "2027-01-02T05:46:04.176216+00:00"
     },
     "rede-premium-tv": {
       "name": "Rede Premium Tv",
@@ -998,7 +998,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fa0bcb9b633147b0f1e0d6f940c2260a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-premium-tv",
-      "last_seen": "2027-01-01T19:42:47.339947+00:00"
+      "last_seen": "2027-01-02T05:46:04.829058+00:00"
     },
     "tv-educadora-batatais": {
       "name": "Tv Educadora Batatais",
@@ -1006,7 +1006,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/169f1167544b925fd0adc8562f7afd54.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-educadora-batatais",
-      "last_seen": "2027-01-01T19:42:47.503414+00:00"
+      "last_seen": "2027-01-02T05:46:05.027266+00:00"
     },
     "w1-web-tv": {
       "name": "W1 Web Tv",
@@ -1014,7 +1014,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/397d5266750510fcc24f3c0f1da948bb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/w1-web-tv",
-      "last_seen": "2027-01-01T19:42:48.090754+00:00"
+      "last_seen": "2027-01-02T05:46:05.555753+00:00"
     },
     "tv-alfenas": {
       "name": "TV Alfenas",
@@ -1022,7 +1022,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/34f7a7a7d4b7571121b23db0cffd0b93.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-alfenas",
-      "last_seen": "2027-01-01T19:42:48.327750+00:00"
+      "last_seen": "2027-01-02T05:46:05.826598+00:00"
     },
     "gen-tv": {
       "name": "Gen Tv",
@@ -1030,7 +1030,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a6120ba569efe5fe7118f81566b35d4f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/gen-tv",
-      "last_seen": "2027-01-01T19:42:48.815516+00:00"
+      "last_seen": "2027-01-02T05:46:06.477119+00:00"
     },
     "mjr-tv": {
       "name": "MJR TV",
@@ -1038,7 +1038,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/539a50bf16a5e19dc492427033484915.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/mjr-tv",
-      "last_seen": "2027-01-01T19:42:49.417924+00:00"
+      "last_seen": "2027-01-02T05:46:07.130138+00:00"
     },
     "paroquia-sao-joao-batista": {
       "name": "Paróquia São João Batista",
@@ -1046,7 +1046,7 @@
       "category": "Católica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f5e3eac18138050a077ec0df2b7e80b3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/paroquia-sao-joao-batista",
-      "last_seen": "2027-01-01T19:42:49.783904+00:00"
+      "last_seen": "2027-01-02T05:46:07.456158+00:00"
     },
     "creative-tv-brasil": {
       "name": "Creative TV",
@@ -1054,7 +1054,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8674f46e91ae306b34b9e5861d4d7a89.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/creative-tv-brasil",
-      "last_seen": "2027-01-01T19:42:50.562839+00:00"
+      "last_seen": "2027-01-02T05:46:08.301631+00:00"
     },
     "rede-sptv": {
       "name": "Rede SPTV",
@@ -1062,7 +1062,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a028c26309735d904e33cedec1a011e6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-sptv",
-      "last_seen": "2027-01-01T19:42:50.702838+00:00"
+      "last_seen": "2027-01-02T05:46:08.451792+00:00"
     },
     "web-tv-juventude": {
       "name": "Web Tv Juventude",
@@ -1070,7 +1070,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1b2f4317c5451b677584812952abcc9b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-juventude",
-      "last_seen": "2027-01-01T19:42:50.787200+00:00"
+      "last_seen": "2027-01-02T05:46:08.586530+00:00"
     },
     "catedral-do-rock-tv": {
       "name": "Catedral do Rock TV",
@@ -1078,7 +1078,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d697ec8c1724e5dc37d8999e9aa71ac3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/catedral-do-rock-tv",
-      "last_seen": "2027-01-01T19:42:50.810565+00:00"
+      "last_seen": "2027-01-02T05:46:08.629224+00:00"
     },
     "tv-curuca": {
       "name": "TV Curuça",
@@ -1086,7 +1086,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/beaa1d89838a77d51155ce6b0b6b4f47.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-curuca",
-      "last_seen": "2027-01-01T19:42:50.833769+00:00"
+      "last_seen": "2027-01-02T05:46:08.671918+00:00"
     },
     "wtv-brasil": {
       "name": "WTV",
@@ -1094,7 +1094,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dbd11ea736693f7c36c61adbd18a2a85.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/wtv-brasil",
-      "last_seen": "2027-01-01T19:42:51.394350+00:00"
+      "last_seen": "2027-01-02T05:46:09.168047+00:00"
     },
     "tvr-sul": {
       "name": "TVR SUL",
@@ -1102,7 +1102,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bf002340b5696c7994425ad6b4c9e201.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvr-sul",
-      "last_seen": "2027-01-01T19:42:51.418249+00:00"
+      "last_seen": "2027-01-02T05:46:09.211470+00:00"
     },
     "tv-nova-mt": {
       "name": "Tv Nova MT",
@@ -1110,7 +1110,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a790014839d85066f01aaf1f84daec13.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-nova-mt",
-      "last_seen": "2027-01-01T19:42:51.959681+00:00"
+      "last_seen": "2027-01-02T05:46:09.651409+00:00"
     },
     "tv-imprensa": {
       "name": "Tv Imprensa - TVI",
@@ -1118,7 +1118,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/66654f0a9b7ea1237fa0e6f13457891a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-imprensa",
-      "last_seen": "2027-01-01T19:42:52.741592+00:00"
+      "last_seen": "2027-01-02T05:46:10.445246+00:00"
     },
     "ja-viu-tv": {
       "name": "Já Viu TV",
@@ -1126,7 +1126,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1928777db7c94a0608743e72c0c8b077.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/ja-viu-tv",
-      "last_seen": "2027-01-01T19:42:53.204255+00:00"
+      "last_seen": "2027-01-02T05:46:11.932086+00:00"
     },
     "radio-esportes-brasilia": {
       "name": "Radio Esportes Brasília",
@@ -1134,7 +1134,7 @@
       "category": "Esportes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ed25aae6cd1cd562aff84aaaa01d6784.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/radio-esportes-brasilia",
-      "last_seen": "2027-01-01T19:42:53.968095+00:00"
+      "last_seen": "2027-01-02T05:46:12.760593+00:00"
     },
     "lamore-rock-show-webtv": {
       "name": "Lamore Rock Show WebTV",
@@ -1142,7 +1142,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/21bae9dbda5e553dc0f618bd5bf36b3c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/lamore-rock-show-webtv",
-      "last_seen": "2027-01-01T19:42:54.107057+00:00"
+      "last_seen": "2027-01-02T05:46:12.909468+00:00"
     },
     "stz-tv": {
       "name": "STZ TV",
@@ -1150,7 +1150,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c0496338a7628318bbdf8916033af566.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/stz-tv",
-      "last_seen": "2027-01-01T19:42:54.341563+00:00"
+      "last_seen": "2027-01-02T05:46:13.059780+00:00"
     },
     "conecta-mais-web-tv": {
       "name": "Conecta Mais Web Tv",
@@ -1158,7 +1158,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/021892b11d9126ac3ab19f643cff0760.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/conecta-mais-web-tv",
-      "last_seen": "2027-01-01T19:42:54.987163+00:00"
+      "last_seen": "2027-01-02T05:46:13.773061+00:00"
     },
     "cultne-tv": {
       "name": "Cultne Tv",
@@ -1166,7 +1166,7 @@
       "category": "Cultura",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e0830b63fdd557dcf3f8c22cc3010017.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/cultne-tv",
-      "last_seen": "2027-01-01T19:42:55.274037+00:00"
+      "last_seen": "2027-01-02T05:46:14.105499+00:00"
     },
     "ov-tv": {
       "name": "OV TV",
@@ -1174,7 +1174,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5ce1658a3dd8162f3d8232c44ed0f01f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/ov-tv",
-      "last_seen": "2027-01-01T19:42:55.408129+00:00"
+      "last_seen": "2027-01-02T05:46:14.250400+00:00"
     },
     "wtj-tv-minas": {
       "name": "TV WTJMINAS",
@@ -1182,7 +1182,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9dfe5b5e040058ad579545aeae32fd53.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/wtj-tv-minas",
-      "last_seen": "2027-01-01T19:42:56.091425+00:00"
+      "last_seen": "2027-01-02T05:46:14.843603+00:00"
     },
     "tv-opiniao-play": {
       "name": "Tv Opinião Play",
@@ -1190,7 +1190,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1ef3616cd4224c86c70ba5b0a11ed8cd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-opiniao-play",
-      "last_seen": "2027-01-01T19:42:56.225300+00:00"
+      "last_seen": "2027-01-02T05:46:14.988328+00:00"
     },
     "web-tv-e-radio-fonte-viva-gospel": {
       "name": "Web Tv e Radio Fonte Viva Gospel",
@@ -1198,7 +1198,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/050e40b4aa2bd249f7d595b14a388ca6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-e-radio-fonte-viva-gospel",
-      "last_seen": "2027-01-01T19:42:57.157849+00:00"
+      "last_seen": "2027-01-02T05:46:15.995275+00:00"
     },
     "tv-votuline": {
       "name": "Tv Votuline",
@@ -1206,7 +1206,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d1616ee681bc3419828472d8ccf4477c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-votuline",
-      "last_seen": "2027-01-01T19:42:57.368009+00:00"
+      "last_seen": "2027-01-02T05:46:16.104870+00:00"
     },
     "oriundi-tv": {
       "name": "Oriundi Tv",
@@ -1214,7 +1214,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b51758f07b127401ce5961d0f13102df.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/oriundi-tv",
-      "last_seen": "2027-01-01T19:42:57.960997+00:00"
+      "last_seen": "2027-01-02T05:46:16.619901+00:00"
     },
     "tvc-brasil-de-noticias": {
       "name": "TVC Brasil de Notícias",
@@ -1222,7 +1222,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/6c0a5f035492c7d59612baa0c2c509c3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvc-brasil-de-noticias",
-      "last_seen": "2027-01-01T19:42:58.047166+00:00"
+      "last_seen": "2027-01-02T05:46:16.734220+00:00"
     },
     "tv-camara-de-mogi-das-cruzes": {
       "name": "Tv Camara de Mogi Das Cruzes",
@@ -1230,7 +1230,7 @@
       "category": "Públicos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/167fb2c4fe0c7401c3f26447702b2730.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-de-mogi-das-cruzes",
-      "last_seen": "2027-01-01T19:42:58.843460+00:00"
+      "last_seen": "2027-01-02T05:46:17.513459+00:00"
     },
     "web-tv-paracatu": {
       "name": "Web Tv Paracatu",
@@ -1238,7 +1238,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ef49e79209a973af1bd1715fdfc3bf3b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-paracatu",
-      "last_seen": "2027-01-01T19:42:59.692812+00:00"
+      "last_seen": "2027-01-02T05:46:18.517469+00:00"
     },
     "tv-mana-brasil": {
       "name": "Tv Maná",
@@ -1246,7 +1246,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9d0ffdf71124f0531b3531c7c82caf03.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mana-brasil",
-      "last_seen": "2027-01-01T19:43:00.347761+00:00"
+      "last_seen": "2027-01-02T05:46:19.217043+00:00"
     },
     "tv-sete-lagoas": {
       "name": "Tv Sete Lagoas",
@@ -1254,7 +1254,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0d7fd8759b2598a188c00fd4980c4ceb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sete-lagoas",
-      "last_seen": "2027-01-01T19:43:00.482000+00:00"
+      "last_seen": "2027-01-02T05:46:19.361702+00:00"
     },
     "tv-rosa-de-saron-alagoinhas": {
       "name": "Tv Rosa De Saron Alagoinhas",
@@ -1262,7 +1262,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8358cee53f07e3d731a73f18e8d3479d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-rosa-de-saron-alagoinhas",
-      "last_seen": "2027-01-01T19:43:00.672652+00:00"
+      "last_seen": "2027-01-02T05:46:19.559047+00:00"
     },
     "rede-alfa": {
       "name": "Rede Alfa",
@@ -1270,7 +1270,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3688abb4736fde8b0ab1e39f2b540899.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-alfa",
-      "last_seen": "2027-01-01T19:43:17.418812+00:00"
+      "last_seen": "2027-01-02T05:46:24.755020+00:00"
     },
     "tv-descalvado": {
       "name": "Tv Descalvado",
@@ -1278,7 +1278,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e8123ee272391a835c94c4f45b142983.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-descalvado",
-      "last_seen": "2027-01-01T19:43:17.852932+00:00"
+      "last_seen": "2027-01-02T05:46:25.213689+00:00"
     },
     "7tvs-bh": {
       "name": "7 TVS",
@@ -1286,7 +1286,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/82b107fe290c6dc12c03ec758eb3f03d.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/7tvs-bh",
-      "last_seen": "2027-01-01T19:43:18.436050+00:00"
+      "last_seen": "2027-01-02T05:46:25.853589+00:00"
     },
     "petlovers-tv": {
       "name": "Petlovers TV",
@@ -1294,7 +1294,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b452dd39e4ab9787fc4c0eb8ba651112.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/petlovers-tv",
-      "last_seen": "2027-01-01T19:43:18.569916+00:00"
+      "last_seen": "2027-01-02T05:46:25.999076+00:00"
     },
     "tvl-tv-legislativa-blumenau": {
       "name": "TVL - TV Legislativa Blumenau",
@@ -1302,7 +1302,7 @@
       "category": "Públicos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b088d5d9386934b582889ce6f7309767.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvl-tv-legislativa-blumenau",
-      "last_seen": "2027-01-01T19:43:19.602212+00:00"
+      "last_seen": "2027-01-02T05:46:27.096236+00:00"
     },
     "leouve-tv": {
       "name": "Leouve Tv",
@@ -1310,7 +1310,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/259c5010a5dc2fd062b5bbf8324ce110.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/leouve-tv",
-      "last_seen": "2027-01-01T19:43:19.745706+00:00"
+      "last_seen": "2027-01-02T05:46:27.279866+00:00"
     },
     "rede-sdp-tv": {
       "name": "Rede Sdp TV",
@@ -1318,7 +1318,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9c715d406bf3e1e4e700fe0a66410b7e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-sdp-tv",
-      "last_seen": "2027-01-01T19:43:20.301837+00:00"
+      "last_seen": "2027-01-02T05:46:27.839863+00:00"
     },
     "tribuna-regional-web-tv": {
       "name": "Tribuna Regional Web Tv",
@@ -1326,7 +1326,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9bbcb82ee8d099a445d3721fdce02c6c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tribuna-regional-web-tv",
-      "last_seen": "2027-01-01T19:43:20.893652+00:00"
+      "last_seen": "2027-01-02T05:46:28.337544+00:00"
     },
     "o-fato-maringa": {
       "name": "O Fato Maringá",
@@ -1334,7 +1334,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0f7f66ac898e3b5126a87e3e5e405319.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/o-fato-maringa",
-      "last_seen": "2027-01-01T19:43:21.027367+00:00"
+      "last_seen": "2027-01-02T05:46:28.482341+00:00"
     },
     "canal-ricos": {
       "name": "Canal Ricos",
@@ -1342,7 +1342,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/f8a3fa9e42936215fde3bd04bb0f35a6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/canal-ricos",
-      "last_seen": "2027-01-01T19:43:21.919230+00:00"
+      "last_seen": "2027-01-02T05:46:29.327747+00:00"
     },
     "tv-brics": {
       "name": "TV BRICS - Português",
@@ -1350,7 +1350,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d2ac9ceedeebd16762d08118f9fc39ab.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-brics",
-      "last_seen": "2027-01-01T19:43:23.407002+00:00"
+      "last_seen": "2027-01-02T05:46:30.868815+00:00"
     },
     "tv-ti-vejo": {
       "name": "TV TI VEJO",
@@ -1358,7 +1358,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/25af72ad702b967819479326866dd21b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-ti-vejo",
-      "last_seen": "2027-01-01T19:43:23.491088+00:00"
+      "last_seen": "2027-01-02T05:46:30.976727+00:00"
     },
     "noticias-agricolas": {
       "name": "Notícias Agrícolas",
@@ -1366,7 +1366,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/fc4bafac99f0014bd628f85263f5d1a0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/noticias-agricolas",
-      "last_seen": "2027-01-01T19:43:24.173732+00:00"
+      "last_seen": "2027-01-02T05:46:31.425704+00:00"
     },
     "tv-nova-familia": {
       "name": "Tv Nova Familia",
@@ -1374,7 +1374,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/53ecbe15c0afe52f3ebfee9491a843ec.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-nova-familia",
-      "last_seen": "2027-01-01T19:43:24.676776+00:00"
+      "last_seen": "2027-01-02T05:46:31.853723+00:00"
     },
     "tv-hortolandia": {
       "name": "Tv Hortolândia",
@@ -1382,7 +1382,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/027a83608c52be4d2bc39aa74a7c5edc.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-hortolandia",
-      "last_seen": "2027-01-01T19:43:25.191717+00:00"
+      "last_seen": "2027-01-02T05:46:32.260878+00:00"
     },
     "tv-avant": {
       "name": "Tv Avant",
@@ -1390,7 +1390,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7ed7d58cc7818e84e767a1acef972749.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-avant",
-      "last_seen": "2027-01-01T19:43:25.325759+00:00"
+      "last_seen": "2027-01-02T05:46:32.405345+00:00"
     },
     "tv-estudio-sertaneja": {
       "name": "Tv Estudio Sertaneja",
@@ -1398,7 +1398,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a014611b55415f6fd5b9c380ab851536.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-estudio-sertaneja",
-      "last_seen": "2027-01-01T19:43:26.117548+00:00"
+      "last_seen": "2027-01-02T05:46:33.270264+00:00"
     },
     "party-tyme-karaoke": {
       "name": "Party Tyme Karaokê",
@@ -1406,7 +1406,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/666f6b375ca15f01e683ec5762e14717.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/party-tyme-karaoke",
-      "last_seen": "2027-01-01T19:43:26.195602+00:00"
+      "last_seen": "2027-01-02T05:46:33.365971+00:00"
     },
     "tv-black-sampa": {
       "name": "TV Black Sampa",
@@ -1414,7 +1414,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ee87288caf3dcddae5f09ad5707c37a3.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-black-sampa",
-      "last_seen": "2027-01-01T19:43:26.660773+00:00"
+      "last_seen": "2027-01-02T05:46:33.855497+00:00"
     },
     "caravelas-tv": {
       "name": "Caravelas Tv",
@@ -1422,7 +1422,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2ad847eda1ae69d8bf5cc4d0e811fa2e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/caravelas-tv",
-      "last_seen": "2027-01-01T19:43:26.745284+00:00"
+      "last_seen": "2027-01-02T05:46:33.888734+00:00"
     },
     "vivam-web-tv": {
       "name": "Vivam Web Tv",
@@ -1430,7 +1430,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a40b87342e5dcbbcefdabd74fd5ffefd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/vivam-web-tv",
-      "last_seen": "2027-01-01T19:43:27.894201+00:00"
+      "last_seen": "2027-01-02T05:46:34.520506+00:00"
     },
     "rede-sulamerica-tv": {
       "name": "Rede Sulamérica TV",
@@ -1438,7 +1438,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/assets/img/fora-do-ar.png",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-sulamerica-tv",
-      "last_seen": "2027-01-01T19:43:28.134028+00:00"
+      "last_seen": "2027-01-02T05:46:34.824606+00:00"
     },
     "nova-rio-tv": {
       "name": "Nova Rio Tv",
@@ -1446,7 +1446,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/assets/img/fora-do-ar.png",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/nova-rio-tv",
-      "last_seen": "2027-01-01T19:43:28.268147+00:00"
+      "last_seen": "2027-01-02T05:46:34.969412+00:00"
     },
     "tv-el-shadai-salvador": {
       "name": "Tv El-Shadai Salvador",
@@ -1454,7 +1454,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4d7932f6adf83bfd214a28e8ed5c6103.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-el-shadai-salvador",
-      "last_seen": "2027-01-01T19:43:32.196470+00:00"
+      "last_seen": "2027-01-02T05:46:39.076833+00:00"
     },
     "unique-sports-1": {
       "name": "Unique Sports 1",
@@ -1462,7 +1462,7 @@
       "category": "Esportes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/47c3f8ec470d526c80efe89c8c095f8a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/unique-sports-1",
-      "last_seen": "2027-01-01T19:43:33.039723+00:00"
+      "last_seen": "2027-01-02T05:46:39.962291+00:00"
     },
     "unique-tv": {
       "name": "Unique TV",
@@ -1470,7 +1470,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/03dddf6f587a157a9de2639a9a1b71fd.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/unique-tv",
-      "last_seen": "2027-01-01T19:43:33.178859+00:00"
+      "last_seen": "2027-01-02T05:46:40.113453+00:00"
     },
     "web-tv-triangulo": {
       "name": "Web Tv Triangulo",
@@ -1478,7 +1478,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0370ca6031db6c5213670bbbaec05fbb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/web-tv-triangulo",
-      "last_seen": "2027-01-01T19:43:33.318911+00:00"
+      "last_seen": "2027-01-02T05:46:40.264274+00:00"
     },
     "tv-caravelas-bahia": {
       "name": "Tv Caravelas",
@@ -1486,7 +1486,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/31b06827552515993ef20d5608ef5735.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-caravelas-bahia",
-      "last_seen": "2027-01-01T19:43:34.042240+00:00"
+      "last_seen": "2027-01-02T05:46:41.038227+00:00"
     },
     "tv-adorando-jesus": {
       "name": "Tv Adorando Jesus",
@@ -1494,7 +1494,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/bd959e5a2f2797240d8a08171c7db83f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-adorando-jesus",
-      "last_seen": "2027-01-01T19:43:34.162296+00:00"
+      "last_seen": "2027-01-02T05:46:41.160708+00:00"
     },
     "giro-tv-news": {
       "name": "Giro TV News",
@@ -1502,7 +1502,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/64febaa2bf458ab08e49bc0147ae4d56.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/giro-tv-news",
-      "last_seen": "2027-01-01T19:43:34.733763+00:00"
+      "last_seen": "2027-01-02T05:46:41.763803+00:00"
     },
     "tv-cacique": {
       "name": "TV Cacique",
@@ -1510,7 +1510,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2dc5b321239462f96a0032027238ad10.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-cacique",
-      "last_seen": "2027-01-01T19:43:35.249797+00:00"
+      "last_seen": "2027-01-02T05:46:50.108703+00:00"
     },
     "tv-otimista": {
       "name": "Tv Otimista",
@@ -1518,7 +1518,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4e0a4eca82d32a2d828245fa0b881df6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-otimista",
-      "last_seen": "2027-01-01T19:43:35.539244+00:00"
+      "last_seen": "2027-01-02T05:46:50.423675+00:00"
     },
     "fm-tv": {
       "name": "FM TV",
@@ -1526,7 +1526,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3b3470710001abbd0f526250561a2e03.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/fm-tv",
-      "last_seen": "2027-01-01T19:43:36.229673+00:00"
+      "last_seen": "2027-01-02T05:46:51.154681+00:00"
     },
     "tvaltojequi": {
       "name": "TVAltoJequi",
@@ -1534,7 +1534,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/66ec93b34ac6d58f0c91aac3db4a54a7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvaltojequi",
-      "last_seen": "2027-01-01T19:43:36.367301+00:00"
+      "last_seen": "2027-01-02T05:46:51.301887+00:00"
     },
     "tv-radio-litoral": {
       "name": "Tv Rádio Litoral",
@@ -1542,7 +1542,7 @@
       "category": "Música",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/34afdf0657bf5883ad46b496fadd2541.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-radio-litoral",
-      "last_seen": "2027-01-01T19:43:36.505109+00:00"
+      "last_seen": "2027-01-02T05:46:51.449567+00:00"
     },
     "tv-cinec": {
       "name": "TV Cinec",
@@ -1550,7 +1550,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8bc55440bcb62e9ab220e35470b1bc7b.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-cinec",
-      "last_seen": "2027-01-01T19:43:37.107063+00:00"
+      "last_seen": "2027-01-02T05:46:51.943537+00:00"
     },
     "amazon-sat-amazonas": {
       "name": "Amazon Sat",
@@ -1558,7 +1558,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2300eb25e4717c0ab191a457caa17b62.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/amazon-sat-amazonas",
-      "last_seen": "2027-01-01T19:43:37.830445+00:00"
+      "last_seen": "2027-01-02T05:46:52.720069+00:00"
     },
     "gln-tv": {
       "name": "GLN TV",
@@ -1566,7 +1566,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/44db0c12711ce2d991d60021cda8a8d2.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/gln-tv",
-      "last_seen": "2027-01-01T19:43:39.201465+00:00"
+      "last_seen": "2027-01-02T05:46:53.832271+00:00"
     },
     "rede-multtv": {
       "name": "Rede MultTV",
@@ -1574,7 +1574,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/16e540bd2d97f7723b3800b018e2aabe.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-multtv",
-      "last_seen": "2027-01-01T19:43:39.657559+00:00"
+      "last_seen": "2027-01-02T05:46:54.333451+00:00"
     },
     "terceira-via-tv": {
       "name": "Terceira Via TV",
@@ -1582,7 +1582,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d5e2f2b7429b8383b4b8cbc887bd4b1a.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/terceira-via-tv",
-      "last_seen": "2027-01-01T19:43:40.143035+00:00"
+      "last_seen": "2027-01-02T05:46:54.891418+00:00"
     },
     "tv-j-sid": {
       "name": "Tv J.SID",
@@ -1590,7 +1590,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0ab5f48ba024a538cd65fd54869ba8ac.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-j-sid",
-      "last_seen": "2027-01-01T19:43:40.744140+00:00"
+      "last_seen": "2027-01-02T05:46:55.533436+00:00"
     },
     "tv-cidade-verde": {
       "name": "TV Cidade Verde",
@@ -1598,7 +1598,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5aaaf81af069b1b3a7639fc85b0023be.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-verde",
-      "last_seen": "2027-01-01T19:43:41.472499+00:00"
+      "last_seen": "2027-01-02T05:46:56.327704+00:00"
     },
     "tv-pop-brasil": {
       "name": "Tv Pop",
@@ -1606,7 +1606,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/7504cda1699120216982a5b487a3fb3e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-pop-brasil",
-      "last_seen": "2027-01-01T19:43:41.580218+00:00"
+      "last_seen": "2027-01-02T05:46:56.442359+00:00"
     },
     "araruna-tv": {
       "name": "Araruna TV",
@@ -1614,7 +1614,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4d13eceb47629ad52c5517a5cbd9c57c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/araruna-tv",
-      "last_seen": "2027-01-01T19:43:41.687927+00:00"
+      "last_seen": "2027-01-02T05:46:56.557061+00:00"
     },
     "tv-alpha-botucatu": {
       "name": "Tv Alpha",
@@ -1622,7 +1622,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3c6961a6067a40a40a23aa8689840c0e.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-alpha-botucatu",
-      "last_seen": "2027-01-01T19:43:41.795090+00:00"
+      "last_seen": "2027-01-02T05:46:56.671958+00:00"
     },
     "guia-tv": {
       "name": "Guia Tv",
@@ -1630,7 +1630,7 @@
       "category": "Educativos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9c27e8db20ac1f7fa79f7956491a1287.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/guia-tv",
-      "last_seen": "2027-01-01T19:43:41.902388+00:00"
+      "last_seen": "2027-01-02T05:46:56.786483+00:00"
     },
     "tv-extremo-oriental": {
       "name": "Tv Extremo Oriental",
@@ -1638,7 +1638,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/af6889de04c0610177c5bb253bd9fac9.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-extremo-oriental",
-      "last_seen": "2027-01-01T19:43:42.009806+00:00"
+      "last_seen": "2027-01-02T05:46:56.901284+00:00"
     },
     "rs-news": {
       "name": "RS NEWS",
@@ -1646,7 +1646,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ebed41ebe2ac5b0f93cb989b6743144c.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rs-news",
-      "last_seen": "2027-01-01T19:43:42.117291+00:00"
+      "last_seen": "2027-01-02T05:46:57.015860+00:00"
     },
     "tv-produto": {
       "name": "TV Produto",
@@ -1654,7 +1654,7 @@
       "category": "Notícias",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4b07c40a574892ebb034ca299a677051.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-produto",
-      "last_seen": "2027-01-01T19:43:42.225061+00:00"
+      "last_seen": "2027-01-02T05:46:57.130775+00:00"
     },
     "tv-pajeu": {
       "name": "Tv Pajeú",
@@ -1662,7 +1662,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/da71246da26ad0c4fcf162403af83225.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-pajeu",
-      "last_seen": "2027-01-01T19:43:42.332696+00:00"
+      "last_seen": "2027-01-02T05:46:57.246093+00:00"
     },
     "tv-geral-salvador": {
       "name": "Tv Geral",
@@ -1670,7 +1670,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/43feeee14e016b539754c6fc69157769.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-geral-salvador",
-      "last_seen": "2027-01-01T19:43:42.440102+00:00"
+      "last_seen": "2027-01-02T05:46:57.360411+00:00"
     },
     "top-tv-on": {
       "name": "TOP TV ON",
@@ -1678,7 +1678,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a5b0f6dc1764428e8e15280341a32663.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/top-tv-on",
-      "last_seen": "2027-01-01T19:43:42.547589+00:00"
+      "last_seen": "2027-01-02T05:46:57.474925+00:00"
     },
     "tv-oitava": {
       "name": "Tv Oitava",
@@ -1686,7 +1686,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a8e39091da69024e5c906a68eab8d059.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-oitava",
-      "last_seen": "2027-01-01T19:43:42.655006+00:00"
+      "last_seen": "2027-01-02T05:46:57.589516+00:00"
     },
     "tv-missao": {
       "name": "TV MISSÃO",
@@ -1694,7 +1694,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/de9df0389453f24ee04b4b3fd561e018.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-missao",
-      "last_seen": "2027-01-01T19:43:42.763241+00:00"
+      "last_seen": "2027-01-02T05:46:57.704355+00:00"
     },
     "rede-super": {
       "name": "Rede Super",
@@ -1702,7 +1702,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/a7bcc803390b08473d347197729c75b1.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-super",
-      "last_seen": "2027-01-01T19:43:43.542856+00:00"
+      "last_seen": "2027-01-02T05:46:58.564668+00:00"
     },
     "rede-qdm": {
       "name": "Rede QDM",
@@ -1710,7 +1710,7 @@
       "category": "Filmes",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/26827ace5c5608c773bbb53cd2486997.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-qdm",
-      "last_seen": "2027-01-01T19:43:43.675494+00:00"
+      "last_seen": "2027-01-02T05:46:58.794256+00:00"
     },
     "tv-folha-do-campo": {
       "name": "TV Folha do Campo",
@@ -1718,7 +1718,7 @@
       "category": "Agronegócio",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2282a288ff53c3db0daede795d407a58.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-folha-do-campo",
-      "last_seen": "2027-01-01T19:43:43.768140+00:00"
+      "last_seen": "2027-01-02T05:46:58.857253+00:00"
     },
     "tv-atitude-new": {
       "name": "Tv Atitude New",
@@ -1726,7 +1726,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1f9944bb95a94d7647e65a9db18322f0.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-atitude-new",
-      "last_seen": "2027-01-01T19:43:43.826532+00:00"
+      "last_seen": "2027-01-02T05:46:58.934712+00:00"
     },
     "despertar-tv": {
       "name": "Despertar Tv",
@@ -1734,7 +1734,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/33dd893e09f03f2002d13b598c1d4bbc.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/despertar-tv",
-      "last_seen": "2027-01-01T19:43:44.523415+00:00"
+      "last_seen": "2027-01-02T05:46:59.685302+00:00"
     },
     "tv-soteropolitana": {
       "name": "TV Soteropolitana",
@@ -1742,7 +1742,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/cd0cb19112f80ae4284913cb004767fb.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-soteropolitana",
-      "last_seen": "2027-01-01T19:43:46.261990+00:00"
+      "last_seen": "2027-01-02T05:47:01.879101+00:00"
     },
     "tv-gazeta-go": {
       "name": "TV Gazeta GO",
@@ -1750,7 +1750,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/29e36ad62ed2f52f7631ec5c5faf91a7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-go",
-      "last_seen": "2027-01-01T19:43:46.916700+00:00"
+      "last_seen": "2027-01-02T05:47:02.475297+00:00"
     },
     "tvctvc-aracatuba": {
       "name": "TVC (TV Gazeta Araçatuba)",
@@ -1758,7 +1758,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c96ceac2738299a42e825c821e6ef272.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvctvc-aracatuba",
-      "last_seen": "2027-01-01T19:43:47.050043+00:00"
+      "last_seen": "2027-01-02T05:47:02.622195+00:00"
     },
     "sds-de-valenca": {
       "name": "SDS de Valença",
@@ -1766,7 +1766,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/24614bd212a31b3f4fef35bcc6496d7f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/sds-de-valenca",
-      "last_seen": "2027-01-01T19:43:47.158167+00:00"
+      "last_seen": "2027-01-02T05:47:02.736708+00:00"
     },
     "igreja-evangelica-cristo-vive": {
       "name": "Igreja Evangélica Cristo Vive",
@@ -1774,7 +1774,7 @@
       "category": "Evangélica",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/774ab73ceb3fce042ef3790f4308c3bc.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/igreja-evangelica-cristo-vive",
-      "last_seen": "2027-01-01T19:43:47.262301+00:00"
+      "last_seen": "2027-01-02T05:47:02.928887+00:00"
     },
     "ministerio-infantil-tv": {
       "name": "Ministério Infantil TV",
@@ -1782,7 +1782,7 @@
       "category": "Desenhos",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/b4cd2b4135c03b25ffe91155d90de53f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/ministerio-infantil-tv",
-      "last_seen": "2027-01-01T19:43:47.510297+00:00"
+      "last_seen": "2027-01-02T05:47:03.237615+00:00"
     },
     "tvc": {
       "name": "TVC",
@@ -1790,7 +1790,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/acf59d8f66ad1f1c4f43514e50afd497.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tvc",
-      "last_seen": "2027-01-01T19:43:51.741338+00:00"
+      "last_seen": "2027-01-02T05:47:05.878381+00:00"
     },
     "tv-litoral-rs": {
       "name": "TV Litoral",
@@ -1798,7 +1798,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/dc29e0a6c8e3f568c1d0f298decd60d7.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-litoral-rs",
-      "last_seen": "2027-01-01T19:43:53.831127+00:00"
+      "last_seen": "2027-01-02T05:47:08.052160+00:00"
     },
     "tv-mar": {
       "name": "TV Mar",
@@ -1806,7 +1806,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0d6a5165349eb0211e6e4cbd9ae168b8.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mar",
-      "last_seen": "2027-01-01T19:43:53.970996+00:00"
+      "last_seen": "2027-01-02T05:47:08.226723+00:00"
     },
     "tv-sol": {
       "name": "TV SOL",
@@ -1814,7 +1814,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/724e6dee71d557094e066a6b9855ca8f.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-sol",
-      "last_seen": "2027-01-01T19:43:54.078311+00:00"
+      "last_seen": "2027-01-02T05:47:08.341221+00:00"
     },
     "brasil-rural-tv": {
       "name": "Brasil Rural TV",
@@ -1822,7 +1822,7 @@
       "category": "Agronegócio",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/e3874d4ea2e212185309154536b53554.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/brasil-rural-tv",
-      "last_seen": "2027-01-01T19:43:54.772371+00:00"
+      "last_seen": "2027-01-02T05:47:08.936277+00:00"
     },
     "tv-clic-brasil": {
       "name": "Tv Clic",
@@ -1830,7 +1830,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c66c33d8c6135b087c6bde8136c41755.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-clic-brasil",
-      "last_seen": "2027-01-01T19:43:55.463271+00:00"
+      "last_seen": "2027-01-02T05:47:09.674873+00:00"
     },
     "tv-mais-news": {
       "name": "Tv Mais News",
@@ -1838,7 +1838,7 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/0e3f60683aaa25e41f7c9b9a87f1bb20.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-news",
-      "last_seen": "2027-01-01T19:43:55.571037+00:00"
+      "last_seen": "2027-01-02T05:47:09.790470+00:00"
     },
     "rede-sempre-tv": {
       "name": "Rede Sempre TV",
@@ -1846,8 +1846,8 @@
       "category": "Variedades",
       "logo": "https://www.cxtv.com.br/img/Tvs/Logo/webp-m/4d78f92ebfd5f3e891c78714aae386e6.webp",
       "url": "https://www.cxtv.com.br/tv-ao-vivo/rede-sempre-tv",
-      "last_seen": "2027-01-01T19:43:56.168682+00:00"
+      "last_seen": "2027-01-02T05:47:10.283945+00:00"
     }
   },
-  "last_update": "2027-01-01T19:43:56.170506+00:00"
+  "last_update": "2027-01-02T05:47:10.285652+00:00"
 }
